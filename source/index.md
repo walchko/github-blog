@@ -1,11 +1,9 @@
 # Major Kevin Walchko
 
-<figure>
-    <center><img src="pics/Farnsworth.png"/></center>
-    <center><img src="pics/space_cmd.png" style="width: 200px"/></center>
-    <center><img src="pics/air_assault2.jpg" style="width: 100px"/></center>
-    <center><img border="0" src="pics/rack.png" style="width: 400px"/></center>
-</figure>
+![](pics/Farnsworth.png "center")
+![](pics/space_cmd.png "center 300px")
+![](pics/air_assault2.jpg "center 150px")
+![](pics/rack.png "center 400px")
 
 ## Academics
 - **2003 DOCTOR OF PHILOSOPHY**, Mechanical Engineering, University of Florida [*Funded through Fellowship from NASA Goddard Space Flight Center*]
@@ -20,6 +18,7 @@
 ## Career
 
 - **2024**  National Reconnaissance Office, Chantilly, VA
+    - Program Manager, Chromia
     - Chief, COMM Lifecycle Readiness
 - **2021** AFRL Space Vehicles Directorate, Kirtland AFB
     - Chief Engineer, Oracle cislunar SSA mission
@@ -41,6 +40,11 @@
 - **2014** Air Command and Staff College, correspondence
 - **2010** Squadron Officer School, residence & correspondence
 - **2004** Air and Space Basic Course, residence
+
+## Military Services
+- **1990 - 1997:** Florida Army National Guard, 19D20YY, SGT
+- **2003 - 2021:** US Air Force, 62E3H, 62E3E, Maj
+- **2021 - 2026:** US Space Force, 62E3E, Maj 
 
 ### Publications
 

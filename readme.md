@@ -1,38 +1,52 @@
-![](pics/ship.jpg)
+![](source/pics/ship.jpg)
 
-This is the Repo that feeds my personal github page. For details on how it
-work, see [this page](https://github.com/walchko/github-blog/blob/master/source/colophon.md)
-which describes the setup/usage.
+> Still in development and constant change :)
 
-# Deployment
+Generate some HTML from Markdown. 
 
-1. Run `./build.py`
-1. Check the `html` folder looks good
-1. Run `./deploy.py`
+## Setup
 
-Output of `build.py` will look something like this:
+I only use one non-python included library to parse Markdown. 
 
+```bash
+pip install -U mistune
+
+# may also need to do:
+git config --global advice.defaultBranchName false
 ```
-(venv) kevin@dalek github-blog % ./build.py
-Cleaning out old html ------------------
-==[python         ] ===============================
->> Markdown: vitualenv.html
->> Jupyter: comparing-file-storage.html
->> Markdown: zmq.html
->> Jupyter: attrs-slots-and-frozen-performance.html
->> Markdown: base64-serialization.html
->> Jupyter: DSP-Filtering.html
->> Markdown: determine-rpi.html
->> Jupyter: sparkline.html
->> Markdown: exceptions.html
->> Markdown: Python-Networking.html
->> Markdown: mkdocs.html
->> Markdown: Using-SSDP-to-Find-Rokus-on-a-Network.html
->> Jupyter: struct-binary-strings.html
->> Markdown: command-line-args.html
->> Markdown: Animated-Matplotlib.html
->> Markdown: poetry.html
->> Markdown: Temp-Files-and-Folders.html
->> Markdown: C-Python-Integration.html
-...
+
+## Usage
+
+```bash
+usage: blog.py [-h] [-p PATH] [-b] [-d]
+
+A simple example of argparse usage
+
+options:
+  -h, --help       show this help message and exit
+  -p, --path PATH  source file location
+  -b, --build
+  -d, --deploy
 ```
+
+# MIT License
+
+**Copyright (c) 2014 Kevin J. Walchko**
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
